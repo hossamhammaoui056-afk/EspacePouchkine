@@ -1,0 +1,140 @@
+/* Reset and base */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Roboto', sans-serif;
+    background-color: #faf9f6;
+    color: #333;
+    line-height: 1.6;
+    font-size: 16px;
+}
+
+.container {
+    width: 90%;
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 20px 0;
+}
+
+header {
+    background-color: #8b5e3c;
+    color: #efd9c1;
+    padding: 20px 0;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+header .logo {
+    font-family: 'Playfair Display', serif;
+    font-size: 2.5rem;
+    font-weight: 700;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 25px;
+    justify-content: flex-end;
+    align-items: center;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: #efd9c1;
+    font-weight: 600;
+    font-size: 1rem;
+    transition: color 0.3s ease;
+}
+
+nav ul li a:hover {
+    color: #f1e3d3;
+}
+
+.section-container {
+    padding: 50px 0;
+    border-bottom: 1px solid #ddd;
+    background-color: #fff;
+    margin-bottom: 40px;
+    box-shadow: 0 4px 8px rgba(139,94,60, 0.1);
+    border-radius: 8px;
+}
+
+.section-container h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 2.25rem;
+    margin-bottom: 20px;
+    color: #6a4429;
+    border-bottom: 3px solid #8b5e3c;
+    padding-bottom: 10px;
+    max-width: max-content;
+}
+
+.menu-category {
+    margin-bottom: 30px;
+}
+
+.menu-category h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.75rem;
+    color: #7b5a35;
+    margin-bottom: 15px;
+}
+
+.menu-category ul {
+    list-style: none;
+}
+
+.menu-category ul li {
+    display: flex;
+    justify-content: space-between;
+    padding: 8px 0;
+    font-size: 1.1rem;
+    border-bottom: 1px solid #eee;
+}
+
+.menu-item {
+    font-weight: 600;
+    color: #4a3b23;
+}
+
+.price {
+    font-weight: 700;
+    color: #8b5e3c;
+}
+
+#contact p {
+    margin-bottom: 10px;
+    font-size: 1.1rem;
+}
+
+footer {
+    background-color: #8b5e3c;
+    color: #efd9c1;
+    text-align: center;
+    padding: 20px 0;
+    font-size: 0.9rem;
+    box-shadow: 0 -2px 8px rgba(0,0,0,0.1);
+    margin-top: 30px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    nav ul {
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    .menu-category ul li {
+        flex-direction: column;
+        gap: 5px;
+    }
+}

@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Café Espace Pouchkine</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display&family=Roboto&display=swap" rel="stylesheet" />
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1 class="logo">Café Espace Pouchkine</h1>
+            <nav>
+                <ul>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#menu">Menu</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section id="about" class="section-container">
+        <div class="container">
+            <h2>Welcome to Café Espace Pouchkine</h2>
+            <p>
+                Experience the charm of classic French café culture with us. 
+                Located in the heart of the city, we offer exquisite pastries, aromatic coffees, and a cozy atmosphere perfect for relaxing or working.
+            </p>
+        </div>
+    </section>
+
+    <section id="menu" class="section-container">
+        <div class="container">
+            <h2>Our Menu</h2>
+
+            <div class="menu-category">
+                <h3>CAFÉ & THÉ </h3>
+                <ul>
+                    <li>
+                        <span class="menu-item">Normal</span>
+                        <span class="price">10DH</span>
+                    </li>
+                    <li>
+                        <span class="menu-item">Cappuccino</span>
+                        <span class="price">12DH</span>
+                    </li>
+                    <li>
+                        <span class="menu-item">Chocolat chaud</span>
+                        <span class="price">12DH</span>
+                    </li>
+                    <li>
+                        <span class="menu-item">THÉ</span>
+                        <span class="price">15DH</span>
+                    </li>
+                </ul>
+            </div>
+
+            <div class="menu-category">
+                <h3>Pastries</h3>
+                <ul>
+                    <li>
+                        <span class="menu-item">Croissant</span>
+                        <span class="price">$3.25</span>
+                    </li>
+                    <li>
+                        <span class="menu-item">Pain au chocolat</span>
+                        <span class="price">$3.75</span>
+                    </li>
+                    <li>
+                        <span class="menu-item">Éclair</span>
+                        <span class="price">$4.00</span>
+                    </li>
+                    <li>
+                        <span class="menu-item">Macaron (3 pcs)</span>
+                        <span class="price">$5.50</span>
+                    </li>
+                </ul>
+            </div>
+
+            <div class="menu-category">
+                <h3>Teas & Others</h3>
+                <ul>
+                    <li><span class="menu-item">Green Tea</span><span class="price">$3.00</span></li>
+                    <li><span class="menu-item">Chai Latte</span><span class="price">$4.25</span></li>
+                    <li><span class="menu-item">Hot Chocolate</span><span class="price">$4.50</span></li>
+                    <li><span class="menu-item">Fresh Orange Juice</span><span class="price">$5.00</span></li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="section-container">
+        <div class="container">
+            <h2>Contact Us</h2>
+            <p>Address: 123 Rue de Pouchkine, Paris, France</p>
+            <p>Email: contact@cafeespacepouchkine.com</p>
+            <p>Phone: +33 1 23 45 67 89</p>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>© 2024 Café Espace Pouchkine. All rights reserved.</p>
+        </div>
+    </footer>
+</body>
+</html>
+            elementsToToggle.forEach(el => {
+                if (el.getAttribute('data-lang') === lang) {
+                    el.style.display = '';
+                } else {
+                    el.style.display = 'none';
